@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 190" width="1120" height="190" role="img" aria-label="Vention Lens four-step workflow: Print Photo, Add Video, Open Scanner, Point and Watch">
+  <rect width="1120" height="190" rx="10" fill="#0D0F12"/>
+  <rect x="0.5" y="0.5" width="1119" height="189" rx="10" fill="none" stroke="#F3F3F0" stroke-opacity="0.14"/>
+
+  <line x1="258" y1="95" x2="292" y2="95" stroke="#4D8DFF" stroke-width="2"/>
+  <line x1="538" y1="95" x2="572" y2="95" stroke="#4D8DFF" stroke-width="2"/>
+  <line x1="818" y1="95" x2="852" y2="95" stroke="#4D8DFF" stroke-width="2"/>
+
+  <rect x="28" y="28" width="230" height="134" rx="8" fill="#131720" stroke="#F3F3F0" stroke-opacity="0.14"/>
+  <text x="48" y="60" fill="#4D8DFF" font-family="system-ui, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2">STEP 1</text>
+  <text x="48" y="92" fill="#F3F3F0" font-family="system-ui, sans-serif" font-size="22" font-weight="700">Print the Photo</text>
+  <text x="48" y="122" fill="#A3A9B2" font-family="system-ui, sans-serif" font-size="13.5">The printed image itself triggers</text>
+  <text x="48" y="141" fill="#A3A9B2" font-family="system-ui, sans-serif" font-size="13.5">playback. Zero QR clutter.</text>
+
+  <rect x="296" y="28" width="242" height="134" rx="8" fill="#131720" stroke="#F3F3F0" stroke-opacity="0.14"/>
+  <text x="316" y="60" fill="#4D8DFF" font-family="system-ui, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2">STEP 2</text>
+  <text x="316" y="92" fill="#F3F3F0" font-family="system-ui, sans-serif" font-size="22" font-weight="700">Add the Video</text>
+  <text x="316" y="122" fill="#A3A9B2" font-family="system-ui, sans-serif" font-size="13.5">Upload trigger photo and clip</text>
+  <text x="316" y="141" fill="#A3A9B2" font-family="system-ui, sans-serif" font-size="13.5">in the admin panel in a minute.</text>
+
+  <rect x="576" y="28" width="242" height="134" rx="8" fill="#131720" stroke="#0A62EB" stroke-opacity="0.7"/>
+  <text x="596" y="60" fill="#4D8DFF" font-family="system-ui, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2">STEP 3</text>
+  <text x="596" y="92" fill="#F3F3F0" font-family="system-ui, sans-serif" font-size="22" font-weight="700">Open One Link</text>
+  <text x="596" y="122" fill="#A3A9B2" font-family="system-ui, sans-serif" font-size="13.5">One browser scanner link works</text>
+  <text x="596" y="141" fill="#A3A9B2" font-family="system-ui, sans-serif" font-size="13.5">across every frame you ship.</text>
+
+  <rect x="856" y="28" width="236" height="134" rx="8" fill="#131720" stroke="#F3F3F0" stroke-opacity="0.14"/>
+  <text x="876" y="60" fill="#4D8DFF" font-family="system-ui, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2">STEP 4</text>
+  <text x="876" y="92" fill="#F3F3F0" font-family="system-ui, sans-serif" font-size="22" font-weight="700">Point and Watch</text>
+  <text x="876" y="122" fill="#A3A9B2" font-family="system-ui, sans-serif" font-size="13.5">Video plays strictly inside the</text>
+  <text x="876" y="141" fill="#A3A9B2" font-family="system-ui, sans-serif" font-size="13.5">photo boundary with sound.</text>
+</svg>
