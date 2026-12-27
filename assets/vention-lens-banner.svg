@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Vention Lens by Rupovia: Browser WebAR video inside framed photos">
+  <defs>
+    <pattern id="vlgrid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#F3F3F0" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="vlglow" cx="76%" cy="50%" r="52%">
+      <stop offset="0%" stop-color="#0A62EB" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#0D0F12" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="340" rx="12" fill="#0D0F12"/>
+  <rect width="1200" height="340" rx="12" fill="url(#vlgrid)"/>
+  <rect width="1200" height="340" rx="12" fill="url(#vlglow)"/>
+  <rect x="0.5" y="0.5" width="1199" height="339" rx="12" fill="none" stroke="#F3F3F0" stroke-opacity="0.14"/>
+
+  <text x="64" y="82" fill="#4D8DFF" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" letter-spacing="2.2">WEBAR PRODUCT BY RUPOVIA</text>
+  <text x="64" y="152" fill="#F3F3F0" font-family="system-ui, -apple-system, sans-serif" font-size="54" font-weight="800" letter-spacing="-1.5">VENTION LENS</text>
+  <text x="64" y="200" fill="#D7D9DC" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="400">Point a phone at a printed photo and play video inside it.</text>
+  <text x="64" y="232" fill="#A3A9B2" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="400">No mobile app. No QR code on the frame. One link for every print.</text>
+
+  <rect x="64" y="266" width="186" height="34" rx="17" fill="#141923" stroke="#4D8DFF" stroke-opacity="0.48"/>
+  <text x="157" y="288" text-anchor="middle" fill="#F3F3F0" font-family="system-ui, sans-serif" font-size="13" font-weight="600">$10 / month per frame</text>
+
+  <rect x="262" y="266" width="146" height="34" rx="17" fill="#141923" stroke="#F3F3F0" stroke-opacity="0.18"/>
+  <text x="335" y="288" text-anchor="middle" fill="#D7D9DC" font-family="system-ui, sans-serif" font-size="13" font-weight="500">Unlimited Views</text>
+
+  <rect x="420" y="266" width="146" height="34" rx="17" fill="#141923" stroke="#F3F3F0" stroke-opacity="0.18"/>
+  <text x="493" y="288" text-anchor="middle" fill="#D7D9DC" font-family="system-ui, sans-serif" font-size="13" font-weight="500">Browser Camera</text>
+
+  <!-- Right visual: Printed frame recognized by phone lens -->
+  <g transform="translate(950, 170)">
+    <rect x="-112" y="-112" width="224" height="224" rx="10" fill="#131720" stroke="#F3F3F0" stroke-opacity="0.24" stroke-width="2"/>
+    <rect x="-86" y="-86" width="172" height="172" rx="4" fill="#0B1324" stroke="#4D8DFF" stroke-width="2"/>
+    <!-- Scanner corner brackets -->
+    <path d="M-72,-54 V-72 H-54 M54,-72 H72 V-54 M-72,54 V72 H-54 M54,72 H72 V54" fill="none" stroke="#00B4E6" stroke-width="3" stroke-linecap="round"/>
+    <!-- Play icon inside photo -->
+    <circle cx="0" cy="0" r="30" fill="#0A62EB" fill-opacity="0.9"/>
+    <polygon points="-8,-13 15,0 -8,13" fill="#F3F3F0"/>
+    <!-- Scan line -->
+    <line x1="-82" y1="22" x2="82" y2="22" stroke="#4D8DFF" stroke-opacity="0.7" stroke-width="1.5"/>
+  </g>
+</svg>
